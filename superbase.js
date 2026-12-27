@@ -1,5 +1,5 @@
 
-import { createClient } from
+import { SUPERBASE } from
   "https://esm.sh/@supabase/supabase-js@2";
 
 // Apne Supabase Project ki details yahan bharo

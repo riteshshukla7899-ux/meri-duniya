@@ -74,7 +74,12 @@
   </div>
 
   <script type="module" src="app.js"></script>
-
+<script>
+document.querySelector("#welcome button").addEventListener("click", function () {
+  document.getElementById("welcome").hidden = true;
+  document.getElementById("login").hidden = false;
+});
+</script>
 </body>
 </html>
 

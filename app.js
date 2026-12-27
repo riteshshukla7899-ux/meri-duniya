@@ -198,4 +198,8 @@ supabase.auth.onAuthStateChange((event, session) => {
   alert("JavaScript Error: " + event.message);
 });
 
+console.log("Meri Duniya JS Loaded");
 
+window.addEventListener("DOMContentLoaded", () => {
+  console.log("Page Loaded");
+});

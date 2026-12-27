@@ -205,3 +205,4 @@ window.addEventListener("DOMContentLoaded", () => {
 });
 window.showLogin = showLogin;
 window.loginUser = loginUser;
+alert("Meri Duniya JavaScript Loaded!");

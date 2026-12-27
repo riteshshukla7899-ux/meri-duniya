@@ -203,3 +203,5 @@ console.log("Meri Duniya JS Loaded");
 window.addEventListener("DOMContentLoaded", () => {
   console.log("Page Loaded");
 });
+window.showLogin = showLogin;
+window.loginUser = loginUser;

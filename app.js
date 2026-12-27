@@ -193,6 +193,9 @@ supabase.auth.onAuthStateChange((event, session) => {
   } else {
     showWelcome();
   }
+})
+  ;window.addEventListener("error", function(event) {
+  alert("JavaScript Error: " + event.message);
 });
 
 
